@@ -1,76 +1,71 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Student Registration Form</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <div class="card">
 
-    <h1>Student Registration Form</h1>
-    <p class="lead">Fill in this form to register</p>
+    <div class="form-container">
+        <h1>Student Registration Form</h1>
+        <p class="subtitle">Fill in this form to register</p>
 
-    <form>
+        <form>
+            <div class="form-group">
+                <label>First Name</label>
+                <input type="text" placeholder="Enter your first name">
+            </div>
 
-      <div class="row">
-        <label>First Name</label>
-        <input type="text" placeholder="Enter your first name">
-      </div>
+            <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" placeholder="Enter your last name">
+            </div>
 
-      <div class="row">
-        <label>Last Name</label>
-        <input type="text" placeholder="Enter your last name">
-      </div>
+            <div class="form-group">
+                <label>E-mail</label>
+                <input type="email" placeholder="Enter your email">
+            </div>
 
-      <div class="row">
-        <label>E-mail</label>
-        <input type="email" placeholder="Enter your e-mail">
-      </div>
+            <div class="form-group">
+                <label>Date of Birth</label>
+                <input type="date">
+            </div>
 
-      <div class="row">
-        <label>Date of Birth</label>
-        <input type="date">
-      </div>
+            <div class="form-group">
+                <label>Set Username</label>
+                <input type="text" placeholder="Set username">
+            </div>
 
-      <div class="row">
-        <label>Set Username</label>
-        <input type="text" placeholder="Set Username">
-      </div>
+            <div class="form-group">
+                <label>Set Password</label>
+                <input type="password" placeholder="Set password">
+            </div>
 
-      <div class="row">
-        <label>Set Password</label>
-        <input type="password" placeholder="Set password">
-      </div>
+            <div class="form-group">
+                <label>Gender</label>
+                <div class="gender-box">
+                    <label><input type="radio" name="gender"> Male</label>
+                    <label><input type="radio" name="gender"> Female</label>
+                    <label><input type="radio" name="gender"> Others</label>
+                </div>
+            </div>
 
-      <div class="row">
-        <label>Gender</label>
-        <div class="radio-group">
-          <label><input type="radio" name="gender"> Male</label>
-          <label><input type="radio" name="gender"> Female</label>
-          <label><input type="radio" name="gender"> Others</label>
-        </div>
-      </div>
+            <div class="form-group">
+                <label>Course</label>
+                <select>
+                    <option>Course</option>
+                    <option>CSE</option>
+                    <option>ECE</option>
+                    <option>EEE</option>
+                    <option>IT</option>
+                </select>
+            </div>
 
-      <div class="row">
-        <label>Course :</label>
-        <select>
-          <option>Course</option>
-          <option>B.Sc</option>
-          <option>B.Com</option>
-          <option>B.Tech</option>
-          <option>MBA</option>
-        </select>
-      </div>
+            <button type="submit" class="btn">Register</button>
+        </form>
+    </div>
 
-      <div class="row actions">
-        <button type="submit" class="btn">Register</button>
-      </div>
-
-    </form>
-
-  </div>
 </body>
 </html>
